@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --ds-charcoal: #202124;
+    --ds-charcoal-deep: #292b2e;
+    --ds-charcoal-ink: #16171a;
+    --ds-offwhite: #f5f3ef;
+    --ds-white: #ffffff;
+    --ds-orange: #f47735;
+    --ds-orange-hover: #df6322;
+    --ds-grey: #a7a9ac;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  .font-mono-tabular {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #f47735;
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.signage-grid-pattern {
+  background-image: linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.signage-grid-pattern-light {
+  background-image: linear-gradient(to right, rgba(32, 33, 36, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(32, 33, 36, 0.04) 1px, transparent 1px);
+  background-size: 32px 32px;
+}

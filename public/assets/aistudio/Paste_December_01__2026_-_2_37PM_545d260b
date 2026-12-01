@@ -1,0 +1,969 @@
+# DREAM SIGNAGE — Complete Professional Website Development Prompt
+
+## 1. Project Overview
+
+Build a complete, premium, production-quality, fully responsive business website for **Dream Signage**, an established signage, branding, interior and printing company based in Karachi, Pakistan.
+
+This must be a professional business website suitable for presenting to a real client and ultimately publishing for actual customers. Do not make it look like a template, student project, generic AI-generated website, or incomplete demo.
+
+**Business name:** Dream Signage  
+**Established:** 2016  
+**Location:** Nazimabad, Karachi, Pakistan  
+**Primary goal:** Showcase completed signage work, establish business credibility, explain services, generate customized signage orders and convert visitors into WhatsApp inquiries.
+
+Build these seven pages:
+
+1. Home
+2. Work
+3. Clients
+4. About Us
+5. Services
+6. Order Now
+7. Contact Us
+
+All seven pages must have their own meaningful content, consistent branding, functional navigation and a polished design. Do not merge pages or create unnecessary additional pages.
+
+---
+
+## 2. Design Direction and Brand Identity
+
+### Theme: Dark Premium Signage
+
+Use a premium combination of:
+
+- Charcoal black: `#202124`
+- Deep charcoal: `#292B2E`
+- Off-white: `#F5F3EF`
+- White: `#FFFFFF`
+- Signature orange: `#F47735`
+- Muted grey: `#A7A9AC`
+
+These colors are design references. Refine their proportions to create a cohesive visual identity.
+
+**Visual balance is essential.** Do not make every section dark. Alternate dark charcoal sections with off-white and white sections. Use orange for primary calls to action, selected highlights, small accents and important interactive elements.
+
+The overall website should feel premium, architectural, creative, modern and trustworthy.
+
+### Typography
+
+- Use a bold, contemporary sans-serif font for headings.
+- Use a clean, highly readable font for body content.
+- Create a strong typographic hierarchy.
+- Use large editorial headings, concise paragraphs and comfortable spacing.
+- Avoid excessive uppercase text, tiny labels and unnecessarily long descriptions.
+
+### Header and Navigation
+
+Create a clean, premium navigation bar containing:
+
+- Dream Signage logo or a professionally styled text-based wordmark if the original logo is unavailable.
+- Home
+- Work
+- Clients
+- About Us
+- Services
+- Order Now
+- Contact Us
+
+Make the navigation responsive with a functional mobile menu.
+
+Highlight the **Order Now** button in orange. The header can become compact or subtly change its background while scrolling.
+
+Use a consistent footer across every page, with important navigation links, contact details, social links and a concise business introduction.
+
+---
+
+## 3. Visual Design and Animation Requirements
+
+The website must have a high-quality visual experience, not just static sections and text.
+
+### Hero Experience
+
+Create an impressive hero section featuring a realistic illuminated 3D signboard, premium channel letters, acrylic lettering or an architectural storefront installation.
+
+Use a cinematic but restrained composition, realistic lighting, natural shadows, material textures and depth.
+
+The hero should immediately communicate what Dream Signage does.
+
+### 3D and Motion Design
+
+Use smooth, performance-friendly animations such as:
+
+- Subtle 3D depth and perspective on featured signage projects.
+- Gentle parallax effects on selected hero imagery.
+- Scroll-triggered fade, reveal and staggered entrance animations.
+- Smooth hover transitions on project cards.
+- Subtle image zoom and depth on category cards.
+- Animated transitions between page sections where appropriate.
+- Refined button hover and focus states.
+- Small motion details that reinforce the premium industrial identity.
+
+Use CSS 3D transforms, lightweight motion libraries or WebGL/Three.js only where they materially improve the experience.
+
+If appropriate, create a subtle 3D signage mockup with realistic illumination and depth. Do not use heavy 3D scenes everywhere.
+
+Animations must be smooth, purposeful and optimized for normal laptops and mobile devices. Respect reduced-motion accessibility preferences.
+
+**Avoid:** excessive spinning objects, distracting floating shapes, random particles, constant movement, overdone glassmorphism, unnecessary gradients, oversized rounded cards and animations that slow the website.
+
+### Images and Assets
+
+Use high-quality, realistic signage photography relevant to Pakistan's commercial market, including shopfronts, restaurants, offices, showrooms and building exteriors.
+
+Use real project photographs supplied by Dream Signage wherever available.
+
+If original photographs have not been supplied, use suitable, high-quality visual placeholders or licensed stock images. Do not present stock photography as verified Dream Signage work.
+
+Do not invent project statistics, customer testimonials, awards, certifications or business achievements.
+
+Use properly licensed fonts, images and icon assets. Avoid watermarks and broken image links.
+
+---
+
+# PAGE 1 — HOME
+
+## Purpose
+
+Introduce Dream Signage, establish credibility and guide visitors toward viewing its work or requesting a customized signage quotation.
+
+### A. Hero Section
+
+Use a visually striking hero with an illuminated 3D signboard as the primary visual.
+
+Suggested headline:
+
+**MAKE YOUR BRAND IMPOSSIBLE TO IGNORE.**
+
+Supporting text:
+
+"From illuminated 3D signage to complete branding and printing solutions, Dream Signage transforms business identities into impactful visual experiences."
+
+Primary CTA: **Explore Our Work**
+
+Secondary CTA: **Get a Quote**
+
+Link the first button to the Work page and the second to Order Now.
+
+Include a small, tasteful line such as "Signage & Branding Solutions Since 2016."
+
+### B. Featured Categories
+
+Show six visually distinctive categories:
+
+1. 3D LED Sign Boards
+2. 3D Acrylic Letters
+3. ACP Sign Boards
+4. Stainless Steel & Metal Letters
+5. LED Neon Signs
+6. LED Light Boxes & Glow Signs
+
+Use a premium image-card grid with clear titles and concise descriptions. Link each card to the relevant category within the Work page.
+
+### C. Selected Work
+
+Create a featured project gallery with large images, varied image proportions and elegant hover interactions.
+
+Include project type labels and concise project titles. Use verified Dream Signage project images when provided.
+
+Do not invent client relationships or claim that an illustrative image is an actual completed project.
+
+Add a CTA: **View All Projects**
+
+### D. About Preview
+
+Heading: **Turning Ideas Into Visible Impact**
+
+Use a short introduction explaining that Dream Signage has provided signage, branding, interior and printing solutions since 2016.
+
+Add a relevant image showing signage production, fabrication or installation.
+
+CTA: **Discover Dream Signage**
+
+### E. Services Preview
+
+Show the main service areas:
+
+- Signage Design & Fabrication
+- 3D Lettering & Illuminated Signs
+- Commercial & Building Signage
+- Branding & Printing
+- Interior Branding Solutions
+- Professional Signage Installation
+
+Link to the Services page.
+
+### F. Work Process Preview
+
+Show a simple five-step process:
+
+Consultation → Site Visit → Design → Fabrication → Installation
+
+Use a clean horizontal timeline on desktop and a vertical timeline on mobile.
+
+### G. Client Portfolio Preview
+
+Display a restrained selection of verified client logos from the supplied client list.
+
+Use actual brand assets, consistent sizing and clean spacing. Do not show every client logo on the homepage.
+
+CTA: **Explore Our Clients**
+
+### H. Final CTA
+
+Heading: **LET'S BUILD SOMETHING THAT STANDS OUT.**
+
+Supporting text: "Tell us about your space, signage requirements and preferred dimensions."
+
+Buttons:
+- Start Your Order
+- Contact Our Team
+
+### I. Footer
+
+Include business contact details, primary navigation, social media links, WhatsApp access and a copyright notice.
+
+Keep the homepage focused. Do not add unnecessary pricing tables, fake testimonials, blogs, newsletters or unrelated content.
+
+---
+
+# PAGE 2 — WORK
+
+## Purpose
+
+Present Dream Signage's signage capabilities through an organized, image-focused portfolio.
+
+### A. Page Introduction
+
+Heading: **OUR WORK**
+
+Supporting text:
+
+"Explore signage, lettering, lighting and branding solutions created for different business environments."
+
+Use a strong editorial banner with a realistic signage visual.
+
+### B. Category Filters
+
+Create working category filters. Selecting a filter must update the displayed portfolio items without reloading the page.
+
+Include these ten categories:
+
+1. **3D LED Sign Boards** — Illuminated 3D signage for retail shops, restaurants, showrooms and commercial buildings.
+2. **3D Acrylic Letters** — Raised acrylic lettering, custom brand names and logo signage.
+3. **ACP Sign Boards** — Aluminium composite panel signboards combined with suitable lettering and branding.
+4. **Stainless Steel & Metal Letters** — Metallic lettering for premium storefronts, offices and corporate environments.
+5. **LED Neon Signs** — Decorative and commercial neon-style signage.
+6. **Backlit & Front-Lit Signs** — Illuminated lettering with front-facing or halo lighting effects.
+7. **LED Light Boxes & Glow Signs** — Illuminated sign boxes for shops and commercial outlets.
+8. **Office & Reception Signs** — Interior logo walls, reception lettering and indoor branding.
+9. **Outdoor & Building Signage** — Facade signs and large-format commercial signage.
+10. **Flex & Printed Sign Boards** — Printed boards, promotional signs and banners.
+
+These are portfolio categories, not a claim that every category has been completed for a particular client. Only display services Dream Signage actually offers.
+
+### C. Project Gallery
+
+Use an attractive, asymmetrical grid or masonry-style layout with carefully balanced image proportions.
+
+Every project card should support:
+
+- High-quality project image.
+- Project title.
+- Relevant category.
+- Optional client name when verified.
+- Short description when genuine project information is available.
+- A tasteful hover interaction.
+
+Selecting a project may open a focused project detail overlay or modal containing a larger image, project information and related work.
+
+Keep the modal accessible, keyboard-friendly and easy to close.
+
+### D. Portfolio Behavior
+
+- Category filters must work.
+- Include an All Work filter.
+- Use responsive image loading.
+- Avoid duplicated images presented as different projects.
+- Use real project photographs when available.
+- Label illustrative imagery clearly if used before real project images are supplied.
+- Do not invent project names, dates, specifications or client approvals.
+
+### E. Conversion CTA
+
+At the end of the page, show:
+
+**HAVE A SIGNAGE PROJECT IN MIND?**
+
+Button: **Request a Custom Quote**
+
+Link to Order Now.
+
+---
+
+# PAGE 3 — CLIENTS
+
+## Purpose
+
+Showcase the client relationships provided by Dream Signage in a polished, professional client portfolio.
+
+### A. Introduction
+
+Heading: **BRANDS WE'VE WORKED WITH**
+
+Supporting text:
+
+"Dream Signage delivers signage, branding and visual communication solutions for businesses across different industries."
+
+Do not make unsupported claims about market leadership, exclusivity or official partnerships.
+
+### B. Client Logo Directory
+
+Create a responsive logo wall using the supplied names below. The full directory must contain all unique client entries, not just a small sample.
+
+Organize logos in a clean, consistent grid with generous spacing and appropriate image sizing.
+
+Use a neutral background, preferably off-white, so logos remain clear. Preserve each brand's original colors, aspect ratio and proportions.
+
+#### Complete supplied client list
+
+1. KFC
+2. Pakistan Army
+3. Faisal Sanitary Fittings
+4. Khao Galli
+5. PSO — Pakistan State Oil
+6. Acai & Beans
+7. Unilever
+8. foodpanda
+9. Ismail Industries Limited
+10. Hamdard
+11. Pakistan Air Force (PAF)
+12. UBL — United Bank Limited
+13. Parwaaz
+14. Burger King
+15. Dragonz Wok
+16. easypaisa
+17. Gateway Express Shipping
+18. Bisconni
+19. Wall's
+20. Dua Dairy Farm
+21. Almas
+22. Phinexintra
+23. BYD
+24. Nature's Love
+25. Yango
+26. Suzuki
+27. IR / Royal Icon
+28. Nimco's
+29. Pakistan Army Special Service Group (SSG)
+30. Pakistan Navy Special Service Group (SSGN)
+31. Halal Addicts
+32. SadaPay
+33. Sialkot / Educational Institute Crest
+34. Sindh Sweets / Bakers
+35. Mehran Ice Cream
+36. Oura
+37. Routine
+38. Outfitters
+39. Ramada / Monogram Hotel
+40. Mahmood Sweets
+41. YBC — Yahya Biryani & Catering
+42. Super United Dairy
+43. Kaybees
+44. DVAGO
+45. Subway
+46. WPP Media
+47. ZIL Limited
+48. Pepsi
+49. Imtiaz
+50. Breakout
+51. DHA City
+52. Broadway Pizza
+53. Sweet Creme
+54. Sigma Empire
+55. Siemens
+56. FreeHit
+57. Pasta Station
+58. Spotify
+59. Diamond Deluxe Foam
+60. Levi's
+61. Sami & Sons Uniforms
+62. Medzah.com
+
+BYD appeared twice in the supplied list. Display it once in the directory rather than creating a duplicate. The original list contains 63 entries including that repeated BYD entry, resulting in 62 unique entries.
+
+### C. Authentic Logo Requirements
+
+This is a real-business presentation. Logo authenticity is essential.
+
+- Use original, authentic brand logos from official brand websites, verified brand media kits or other reliable authorized sources.
+- Prefer SVG or high-resolution transparent PNG files.
+- Preserve original brand colors, shapes, symbols and typography.
+- Do not redraw, approximate, recreate or hallucinate a recognizable logo using AI.
+- Do not substitute a generic icon for a brand logo.
+- Do not display broken image icons or leave unfinished asset paths.
+- If an authentic logo cannot be sourced reliably, use the exact client name as a clean text-based wordmark until an approved asset is available.
+- Do not claim that an asset is an official logo unless its authenticity has been checked.
+
+For military and institutional entries, use only authentic and appropriately authorized insignia. Do not fabricate official-looking military crests or modify insignia.
+
+### D. Logo Directory Presentation
+
+Include a subtle search field so visitors can find a brand by name. Add industry filters only if they can be populated accurately.
+
+Use subtle hover effects, such as a small elevation or opacity change. Avoid recoloring logos in ways that alter brand identity.
+
+Do not automatically imply that every listed company endorses Dream Signage. Present the directory as a client portfolio based on the company's supplied information, subject to the company's confirmation and permission to publish each relationship and logo.
+
+### E. Closing CTA
+
+Heading: **YOUR BRAND COULD BE NEXT.**
+
+Button: **Discuss Your Project**
+
+Link to Order Now or Contact Us.
+
+---
+
+# PAGE 4 — ABOUT US
+
+## Purpose
+
+Present Dream Signage's company background, values, mission and vision through clear content sections.
+
+### A. Hero
+
+Heading: **ABOUT DREAM SIGNAGE**
+
+Subheading: **Your Reliable Partner for Modern Signage, Interiors, Branding, and Printing Services.**
+
+Use a premium photograph showing signage craftsmanship, fabrication or a finished commercial installation.
+
+### B. About Us
+
+Use the following company information without changing its meaning:
+
+"Since 2016, Dream Signage has delivered innovative signage, branding, and visual merchandising solutions that help businesses strengthen their identity and maximize brand recognition. Today, we stand as a complete, one-stop provider for all signage, branding, interior, and printing needs. Driven by a commitment to quality, creativity, and precision, we transform ideas into impactful visual experiences that leave a lasting impression.
+
+Our team of skilled, dedicated professionals works passionately to design, manufacture, and deliver custom branding solutions tailored to our diverse clientele. From initial concept to final execution, we focus on excellence, innovation, and complete customer satisfaction in every project we undertake.
+
+At Dream Signage, we believe every brand deserves to stand out—and we bring that vision to life through creative design, advanced technology, and premium craftsmanship."
+
+Break this content into readable paragraphs with an editorial layout, not a single oversized text block.
+
+### C. Mission
+
+Heading: **OUR MISSION**
+
+"To deliver high-quality brand visibility solutions that exceed customer expectations—focusing on value creation and reliable service to ensure complete customer satisfaction."
+
+Display this in a clear, prominent content section.
+
+### D. Vision
+
+Heading: **OUR VISION**
+
+"To lead our industry with professionalism and innovation, delivering seamless, cost-effective solutions tailored to meet our customers' evolving needs."
+
+Place the Vision beside the Mission on desktop and stack both sections on mobile.
+
+### E. What We Stand For
+
+Use four concise principles derived from the supplied company information:
+
+- Quality Craftsmanship
+- Creative Solutions
+- Precision & Reliability
+- Customer Satisfaction
+
+Do not invent certifications, awards, numerical performance claims or unsupported company milestones.
+
+### F. Brand Statement
+
+Heading: **EVERY BRAND DESERVES TO STAND OUT.**
+
+Use a premium image of illuminated signage or a finished installation with a link to the Work page.
+
+Keep this page focused on genuine company information rather than generic filler content.
+
+---
+
+# PAGE 5 — SERVICES
+
+## Purpose
+
+Explain the services and five-stage workflow in a clear, visual format.
+
+### A. Page Introduction
+
+Heading: **OUR SERVICES**
+
+Supporting text:
+
+"From the initial consultation to final installation, we provide coordinated signage and branding solutions designed around your requirements."
+
+### B. Main Services
+
+Present the services that Dream Signage actually provides, using relevant imagery and concise descriptions:
+
+1. **3D Signage & Lettering** — Custom 3D letters and business signage.
+2. **Illuminated Signage** — LED, backlit, front-lit and neon-style signage.
+3. **Commercial & Outdoor Signage** — Shopfronts, building facades and commercial displays.
+4. **Branding & Printing** — Printed signage and visual branding solutions.
+5. **Interior Branding** — Reception logos, office signs and interior visual communication.
+6. **Signage Installation** — Installation coordination and on-site execution.
+
+Do not claim unsupported technical capabilities or services that the company does not offer.
+
+### C. Work Process
+
+Create a prominent five-stage process timeline with numbers, icons and short descriptions.
+
+#### 01 — Consultation
+
+"Upon inquiry, we arrange a meeting to discuss your specific requirements, capture signage specifications, and review any planning permissions needed to move your project forward."
+
+#### 02 — Site Visit
+
+"A member of our skilled team visits your premises to take precise measurements and assess material, mounting, and access equipment requirements."
+
+#### 03 — Design
+
+"Our design team handles all technical aspects of production, ensuring quality and alignment with your vision by providing mockups and proofs for your approval at every stage."
+
+#### 04 — Fabrication
+
+"Once the final design is approved, we establish a projected turnaround timeline. Our design and production specialists collaborate closely with our metal shop, woodworkers, print room, and assembly teams to execute the original concept flawlessly."
+
+#### 05 — Installation
+
+"Our dedicated installation team coordinates directly with your designated contact to manage site access, ensuring your new signage is installed safely and at your convenience."
+
+Preserve the intended meaning of this supplied content. Present each stage as a clean, readable section with relevant visuals or restrained icons.
+
+### D. How the Process Works
+
+Show a simple visual progression:
+
+Requirement → Measurement → Design Approval → Production → Installation
+
+Do not imply that a project can be manufactured without customer approval.
+
+### E. CTA
+
+Heading: **READY TO START YOUR SIGNAGE PROJECT?**
+
+Buttons:
+- Customize Your Order
+- Contact Us
+
+Link these buttons to Order Now and Contact Us.
+
+---
+
+# PAGE 6 — ORDER NOW
+
+## Purpose
+
+Build a functional custom-signage order configurator. Customers must be able to specify their requirements before sending an inquiry through WhatsApp.
+
+This is NOT a standard e-commerce checkout. Customers do not directly purchase a fixed product with an automatic payment. They configure their signage and submit an inquiry for confirmation and quotation.
+
+### A. Page Introduction
+
+Heading: **CUSTOMIZE YOUR SIGNAGE**
+
+Supporting text:
+
+"Every signage project is different. Tell us what you need, select your preferred specifications and send your request directly to our team on WhatsApp."
+
+Display a compact, premium visual of a 3D signboard beside the form.
+
+### B. Custom Signage Form
+
+Create a clean, step-based or well-organized form with the following fields.
+
+#### Step 1 — Choose Signage Type
+
+Use a functional dropdown with these options:
+
+- 3D LED Sign Board
+- 3D Acrylic Letters
+- ACP Sign Board
+- Stainless Steel / Metal Letters
+- Front-Lit Signage
+- Backlit / Halo-Lit Signage
+- LED Neon Sign
+- LED Light Box / Glow Sign
+- Office / Reception Sign
+- Outdoor / Building Signage
+- Flex / Printed Sign Board
+- Other / Custom Requirement
+
+Only offer options that the company confirms it can manufacture or supply.
+
+#### Step 2 — Enter Dimensions
+
+Provide dimension inputs for:
+
+- Width
+- Height
+- Unit of measurement: Feet or Inches
+
+**Maximum supported width and height: 5 feet each.**
+
+Enforce this maximum in the actual form validation, not just in the displayed text.
+
+If the business intends the limit to apply to overall area rather than each dimension, that must be clarified before launch. Do not silently reinterpret the maximum.
+
+The interface must:
+
+- Accept positive numeric values only.
+- Convert inches and feet correctly when the measurement unit changes.
+- Reject zero, negative numbers and invalid values.
+- Prevent dimensions from exceeding the configured five-foot maximum.
+- Display clear inline validation messages.
+- Update the preview and calculated dimensions immediately when valid values change.
+
+Display a note:
+
+"Maximum supported dimension: 5 ft per side. For larger signage requirements, contact our team."
+
+If a customer's intended size exceeds the limit, offer a contact option rather than silently accepting the order.
+
+#### Step 3 — Material & Finish
+
+Provide relevant options, subject to availability:
+
+- Acrylic
+- Stainless Steel
+- Aluminium / Metal
+- ACP Panel
+- Other / Discuss with Team
+
+Allow customers to choose a finish when applicable, such as a metallic, matte or gloss finish. Do not show irrelevant finishes for incompatible materials.
+
+#### Step 4 — Lighting
+
+Provide these options:
+
+- Front-Lit LED
+- Backlit / Halo-Lit
+- Non-Illuminated
+- Neon-Style LED
+- Not Sure — Recommend for Me
+
+Display only compatible lighting options for the selected signage type.
+
+#### Step 5 — Installation
+
+Options:
+
+- Installation Required
+- Supply Only
+- Discuss with Team
+
+Ask for the installation city or area when installation is selected.
+
+#### Step 6 — Design & Branding Details
+
+Include:
+
+- Business or brand name.
+- Required text for the sign.
+- Optional additional requirements.
+- Preferred color or finish.
+- Intended installation location.
+- Optional reference image upload if supported.
+
+Do not require the customer to upload a reference image.
+
+#### Step 7 — Customer Details
+
+Collect:
+
+- Full name.
+- Contact number.
+- Business name (optional).
+- City / area.
+- Additional notes (optional).
+
+Keep the form short and mobile-friendly.
+
+### C. Live Dimension Preview
+
+Show a lightweight visual preview of the customized signage.
+
+The preview should respond to the selected signage type, approximate dimensions, text and lighting selection wherever practical.
+
+For example, entering "DREAM" should display that text on the preview sign.
+
+Use a CSS-based or lightweight 3D mockup. A fully accurate manufacturing-grade 3D model is not required.
+
+Label the preview:
+
+"Illustrative preview — final appearance may vary after design approval."
+
+Do not pretend that the preview is a final approved production drawing.
+
+### D. Cost Calculator
+
+Implement a clear calculation module that updates when the customer changes valid dimensions or available options.
+
+Important: Do not invent material prices, installation fees, fabrication rates or profit margins.
+
+If Dream Signage's actual pricing rules have not been supplied, build the calculator interface and calculation engine so verified prices can be configured later. Until then:
+
+- Show the selected specifications and calculated dimensions.
+- Display "Quotation required" instead of an invented price.
+- Explain that the final price depends on material, lighting, fabrication and installation requirements.
+- Allow the customer to submit the configuration for a quotation.
+
+If actual rates are supplied later, calculate the estimate using a clearly defined and configurable pricing formula. Display an estimate disclaimer and confirm the final quotation through the business.
+
+### E. Validation & Review
+
+Before sending the request, display an order summary containing:
+
+- Signage type.
+- Dimensions and units.
+- Material and finish.
+- Lighting.
+- Installation preference.
+- Required text.
+- Customer details.
+- Additional notes.
+
+Add a checkbox acknowledging that the preview is illustrative and the final quotation and design require confirmation.
+
+Validate required fields and display useful error messages.
+
+### F. WhatsApp Order Submission
+
+The main CTA must be:
+
+**SEND ORDER ON WHATSAPP**
+
+Use the business's WhatsApp number:
+
+`+92 345 8866688`
+
+Use the international number format in the WhatsApp link: `923458866688`.
+
+On clicking the CTA:
+
+1. Validate all required fields.
+2. Prepare a readable, URL-encoded WhatsApp message containing the customer's complete order configuration.
+3. Open WhatsApp using a valid `wa.me` link with the prefilled message.
+4. Allow the customer to review and manually send the message.
+
+Example message format:
+
+Hello Dream Signage,
+
+I would like to request a quotation for customized signage.
+
+Customer Name: [Name]
+Contact Number: [Phone]
+Business Name: [Business Name]
+Signage Type: [Selected Type]
+Width: [Width and Unit]
+Height: [Height and Unit]
+Material: [Selected Material]
+Finish: [Selected Finish]
+Lighting: [Selected Lighting]
+Installation: [Selected Preference]
+Installation Area: [City / Area]
+Required Text: [Sign Text]
+Additional Requirements: [Notes]
+
+Please review my requirements and share a quotation.
+
+Thank you.
+
+Populate every field dynamically using the customer's actual inputs. Do not send placeholder labels or undefined values.
+
+If a field is optional and empty, omit it or mark it as not provided.
+
+Do not claim that an order has been placed, paid for or accepted merely because WhatsApp opened. Explain that the customer must send the message and wait for confirmation.
+
+If image uploads are supported, do not claim that the image attachment will be sent through the prefilled WhatsApp text link. Provide a separate instruction for attaching the reference image in WhatsApp.
+
+### G. Additional Contact Option
+
+Add a secondary CTA:
+
+**NEED A LARGER OR COMPLEX SIGN?**
+
+Link to Contact Us or open a WhatsApp inquiry with a suitable prefilled message.
+
+The entire form must work correctly on mobile, including dimension controls, validation, the preview, order summary and WhatsApp submission.
+
+---
+
+# PAGE 7 — CONTACT US
+
+## Purpose
+
+Make it easy for customers to contact Dream Signage, find the business location and start an inquiry.
+
+### A. Introduction
+
+Heading: **LET'S TALK ABOUT YOUR PROJECT**
+
+Supporting text:
+
+"Have a signage, branding or printing requirement? Get in touch with our team to discuss your project."
+
+### B. Contact Details
+
+Display the following information exactly as supplied:
+
+**Email:** Dreamsignsage@gmail.com
+
+Note: Preserve the spelling provided by the business, including the extra "s" in "Dreamsignsage". Do not silently correct it. Verify the email address with the business before launch.
+
+**Phone:** +92 345 8866688
+
+**WhatsApp:** +92 345 8866688
+
+**Address:** Plot F2, 8, near Qudosia Mosque, Block 1, Nazimabad, Karachi, Pakistan.
+
+**P.O. Box:** 74600
+
+Make the phone number clickable with a `tel:` link, the email clickable with a `mailto:` link, and WhatsApp clickable with the correct international-format link.
+
+### C. Location
+
+Create a clear location section with the supplied address.
+
+If a map is embedded, use the actual verified business location. Do not place an arbitrary map pin or invent geographic coordinates.
+
+Provide a map link or directions link only after verifying that it points to the correct location.
+
+### D. Social Media
+
+Show the following social profiles:
+
+- Facebook: @dreamsignage
+- LinkedIn: @dreamsignage
+- Instagram: @dreamsignagepk
+
+Use the actual profile URLs after verification. Do not invent social profile links from usernames alone.
+
+If a profile cannot be verified, show the username as text until the correct URL is supplied.
+
+### E. Contact Form
+
+Include a compact form with:
+
+- Full Name
+- Email or Phone Number
+- Subject
+- Message
+
+Validate required fields and display clear success or error feedback.
+
+Do not display a false success message if the form has no working submission mechanism. If no backend or email integration is configured, provide a working WhatsApp inquiry fallback and explain that the message will open in WhatsApp for the user to send.
+
+### F. Final CTA
+
+Add a clear WhatsApp contact button and a link back to Order Now.
+
+---
+
+# 4. Functional Requirements
+
+The website must be functional, not just visually attractive.
+
+Implement:
+
+- Seven separate, working pages.
+- Working navigation and mobile menu.
+- Working category filters on Work.
+- Search on the Clients directory.
+- Correct internal links between pages.
+- Functional custom signage configurator.
+- Unit conversion and maximum dimension validation.
+- Live dimension preview.
+- Configurable quotation calculation.
+- WhatsApp message generation with customer inputs.
+- Working phone, email and verified social links.
+- Form validation and appropriate error states.
+- Accessible modal interactions if project detail modals are used.
+- Responsive layouts for mobile, tablet and desktop.
+- Loading states and meaningful empty states where appropriate.
+
+Use reusable components and a maintainable structure. Do not build separate inconsistent headers or footers for each page.
+
+If using a frontend framework, use a clean component-based architecture. Keep the form state, validation and WhatsApp message-generation logic organized and testable.
+
+Do not add authentication, a customer dashboard, an admin panel, payment processing, online checkout or a database unless specifically required. This website is a business presentation and inquiry-generation website.
+
+---
+
+# 5. Performance, Accessibility & SEO
+
+### Performance
+
+- Optimize image sizes and use modern formats when available.
+- Lazy-load below-the-fold images.
+- Avoid oversized video backgrounds and heavy 3D assets.
+- Minimize layout shifts and excessive animation.
+- Keep interactions responsive on ordinary mobile devices.
+- Ensure every image has an appropriate alternative text.
+
+### Accessibility
+
+- Use semantic headings and navigation.
+- Maintain readable text contrast.
+- Support keyboard navigation.
+- Give form controls proper labels.
+- Provide visible focus states.
+- Respect reduced-motion preferences.
+
+### SEO
+
+Use descriptive page titles and meta descriptions for all seven pages.
+
+Focus on relevant search phrases, naturally used in content:
+
+- 3D Sign Boards in Karachi
+- 3D LED Signage
+- Acrylic Letters
+- ACP Sign Boards
+- Signage and Branding Services
+- Commercial Sign Boards
+- Signage Installation in Karachi
+
+Use descriptive image alt text and meaningful page URLs.
+
+Do not add fabricated reviews, fake star ratings, misleading structured data or unsupported claims.
+
+---
+
+# 6. Final Quality Requirements
+
+Before considering the website complete, verify the following:
+
+1. All seven pages exist and contain their required content.
+2. Every navigation item opens the correct page.
+3. The design is visually consistent across the entire website.
+4. Dark and light sections alternate naturally.
+5. Orange accents are used purposefully.
+6. The hero and featured work look premium and relevant to signage.
+7. The Clients page contains all 62 unique supplied client entries.
+8. Authentic logos are used only when reliably sourced and appropriate for publication.
+9. Missing logo assets use clean text-based fallbacks, not fabricated logos.
+10. Work category filters and Clients search actually function.
+11. The order form rejects invalid dimensions and enforces the configured maximum.
+12. The calculator never displays invented prices.
+13. WhatsApp opens with the correct number and dynamically generated message.
+14. Optional fields do not generate broken or undefined message content.
+15. The contact information and supplied company content are preserved accurately.
+16. Mobile, tablet and desktop layouts are properly tested.
+17. Animations are smooth and do not impair usability.
+18. There are no broken images, dead buttons, placeholder links, empty sections or console errors.
+19. No fake testimonials, invented projects, fabricated achievements or unnecessary content are added.
+20. All unverified business details, logo permissions, pricing rules and social links are clearly identified for confirmation before public launch.
+
+**Final direction:** Build the complete website, not a written design proposal. Prioritize professional visual quality, accurate business information, authentic branding, functional interactions, a premium signage portfolio and a reliable WhatsApp-based custom order experience. Keep every section purposeful, concise and polished.

@@ -1,0 +1,6 @@
+{
+  "name": "Dream Signage",
+  "description": "Custom 3D LED signage, acrylic lettering, ACP sign boards, interior branding, and printing solutions in Karachi, Pakistan since 2016.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
